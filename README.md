@@ -26,7 +26,7 @@ https://jsonplaceholder.typicode.com/users
 1. Install dependencies:
    ```bash
    npm install
-````
+   ```
 
 2. Start development server:
 
