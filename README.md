@@ -54,6 +54,6 @@ This script will create:
 * `app/page.tsx` → UI page
 * `app/api/storeUsers/route.ts` → API route for storing users in DB
 * `lib/db.ts` → MSSQL connection file
-* `sql/setup.sql` → Database + Stored Procedure + Snapshot script
+* `sql/setup.sql` → Database + Stored Procedure + Snapshot script 
 
-```
+``
